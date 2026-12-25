@@ -1,0 +1,10 @@
+name = "lean-chesslib"
+version = "0.1.0"
+defaultTargets = ["lean-chesslib"]
+
+[[lean_lib]]
+name = "LeanChesslib"
+
+[[lean_exe]]
+name = "lean-chesslib"
+root = "Main"
